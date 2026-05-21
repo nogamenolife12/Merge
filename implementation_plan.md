@@ -24,12 +24,12 @@ Merge is a Cyber Risk Quantification (CRQ) platform designed to translate a comp
 
 ### 1. Cost of Data Breach Constants (IBM 2024 Averages)
 We will hardcode the following baseline costs (in USD) representing the average cost of a data breach per industry:
-*   **Healthcare**: $9,770,000
-*   **Finance**: $6,080,000
-*   **Technology**: $5,360,000
-*   **Retail**: $3,480,000
-*   **E-commerce**: $3,800,000
-*   **Government**: $2,200,000
+*   **Healthcare**: $7,420,000
+*   **Finance**: $5,560,000
+*   **Technology**: $4,970,000
+*   **Retail**: $3,900,000 (estimated proxy between retail/services)
+*   **E-commerce**: $2,960,000
+*   **Government**: $2,830,000
 
 #### Company Size Multipliers:
 *   **Small (<500)**: `0.2` (scales down average exposure to account for lower scale)
