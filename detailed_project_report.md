@@ -10,19 +10,19 @@ The application is structured as a decoupled full-stack architecture comprising 
 
 ```mermaid
 graph TD
-    subgraph Frontend [React Dev Server - Port 5174]
-        A[Onboarding Form] -->|1. Submit Posture Data| B[Animated Processing Screen]
-        B -->|2. HTTP POST /api/analyze| C[Express REST API]
-        D[Interactive Dashboard] <-->|5. Dynamic USD/INR Switch| E[State Manager]
-        C -->|4. Return Calculated Metrics| D
+    subgraph Frontend ["React Dev Server - Port 5174"]
+        A["Onboarding Form"] -->|"1. Submit Posture Data"| B["Animated Processing Screen"]
+        B -->|"2. HTTP POST /api/analyze"| C["Express REST API"]
+        D["Interactive Dashboard"] <-->|"5. Dynamic USD/INR Switch"| E["State Manager"]
+        C -->|"4. Return Calculated Metrics"| D
     end
     
-    subgraph Backend [Express Server - Port 5001]
-        C --> F[FAIR Risk Engine]
-        F --> G[Dynamic Summary Generator]
-        F --> H[NVD API Client]
-        H -->|3a. Call NVD REST API (3s timeout)| I[NIST NVD Database]
-        H -->|3b. Fail / Timeout Fallback| J[Local High-Fidelity CVE DB]
+    subgraph Backend ["Express Server - Port 5001"]
+        C --> F["FAIR Risk Engine"]
+        F --> G["Dynamic Summary Generator"]
+        F --> H["NVD API Client"]
+        H -->|"3a. Call NVD REST API (3s timeout)"| I["NIST NVD Database"]
+        H -->|"3b. Fail / Timeout Fallback"| J["Local High-Fidelity CVE DB"]
     end
 ```
 
