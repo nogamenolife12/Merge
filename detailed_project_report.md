@@ -62,12 +62,12 @@ LM represents the total financial cost of a successful security incident. We ini
 
 | Industry Sector | Baseline Cost (USD) |
 | :--- | :--- |
-| **Healthcare** | $9,770,000 |
-| **Finance** | $6,080,000 |
-| **Technology** | $5,360,000 |
-| **E-commerce** | $3,800,000 |
-| **Retail** | $3,480,000 |
-| **Government** | $2,200,000 |
+| **Healthcare** | $7,420,000 |
+| **Finance** | $5,560,000 |
+| **Technology** | $4,970,000 |
+| **E-commerce** | $3,900,000 |
+| **Retail** | $2,960,000 |
+| **Government** | $2,830,000 |
 
 #### Cost Modifiers:
 *   **Organization Size Multipliers**:
